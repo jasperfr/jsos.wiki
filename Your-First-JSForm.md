@@ -13,3 +13,6 @@ The application variable is now a valid window you can use. But wait, it's not s
 `application.start();`
 
 This will call the start function of the JSFrame and render it on the browser.
+
+You will probably see something like this:
+![](https://imgur.com/a/gk961kK)
