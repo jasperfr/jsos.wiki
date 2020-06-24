@@ -47,3 +47,36 @@ let application = new JSFrame()
 ```
 
 Keep in mind that the `start()` function renders the window and all of its components. If you want to add a new component after you have called this function, be sure to call the `invalidate()` function on the JSFrame. This will refresh all the components of the JSFrame. A handy tip is to **always call the `start()` function last!**
+
+## Creating a new label
+(todo...)
+
+## Adding an image
+(todo...)
+
+## Adding a new button
+(todo...)
+
+## Adding functional magic to the button
+(todo...)
+
+## Getting and setting local variables on the JSForm
+(todo...)
+
+## Your first JTextBox
+(todo...)
+
+## Your First JMenu
+(todo...)
+
+## Adding a new JMenu Item
+(todo...)
+
+## Layouts and Panels
+(todo...)
+
+## Working with the magical Table Layout
+(todo...)
+
+## Communicating with other windows
+(todo...)
